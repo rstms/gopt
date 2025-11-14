@@ -1,0 +1,7 @@
+gopt
+gopt.exe
+notes
+cruft
+*.core
+*.log
+*postactivate
